@@ -1,2 +1,2 @@
 241494295ad3b5637bad6d68c8291b345637119afc2e5797cb0693fac0b08dfa  arbitrum-trading-win-x64.zip
-5e27c045fdfc731d50d0f28c3bddf6b0b3e1e9f9a4da046fcaf0042eb596e5d4  
+5e27c045fdfc731d50d0f28c3bddf6b0b3e1e9f9a4da046fcaf0042eb596e5d4  arbitrum-trading-macos-universal.zip
