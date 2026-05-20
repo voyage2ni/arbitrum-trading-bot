@@ -1,1 +1,3 @@
-# Arbitrum Trading 
+# Arbitrum Trading Bot
+
+Arbitrum Trading Bot 
