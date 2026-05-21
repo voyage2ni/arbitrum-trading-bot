@@ -1,3 +1,3 @@
 # Arbitrum Trading Bot
 
-Arbitrum Trading Bot 
+Arbitrum Trading Bot is an offline-first, 
