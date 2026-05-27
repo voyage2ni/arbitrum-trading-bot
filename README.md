@@ -1,3 +1,3 @@
 # Arbitrum Trading Bot
 
-Arbitrum Trading Bot is an offline-first, scriptable release for 
+Arbitrum Trading Bot is an offline-first, scriptable release for arbitrum trading bot workflows. 
