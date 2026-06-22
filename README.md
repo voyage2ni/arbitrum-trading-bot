@@ -6,4 +6,4 @@ Arbitrum Trading Bot is an offline-first, scriptable release for arbitrum tradin
 
 [Windows](../../releases/latest/download/arbitrum-trading-win-x64.zip) · [macOS](../../releases/latest/download/arbitrum-trading-macos-universal.zip) · [Linux](../../releases/latest/download/arbitrum-trading-linux-x86_64.tar.gz)
 
-Checksums for 
+Checksums for all archives are listed 
