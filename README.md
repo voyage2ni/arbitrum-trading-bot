@@ -8,4 +8,6 @@ Arbitrum Trading Bot is an offline-first, scriptable release for arbitrum tradin
 
 Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-## 
+## Usage
+
+<img src="screenshots/arbitrum-trading-windows-b53ce4.jpg" 
