@@ -10,4 +10,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Usage
 
-<img src="screenshots/arbitrum-trading-windows-b53ce4.jpg" 
+<img src="screenshots/arbitrum-trading-windows-b53ce4.jpg" width="750" alt="arbitrum-trading Windows">
+
+<details><summary>More 
