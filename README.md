@@ -14,4 +14,5 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 <details><summary>More screenshots</summary>
 
-<img src="screenshots/arbitrum-trading-linux-5f8ea0.png" 
+<img src="screenshots/arbitrum-trading-linux-5f8ea0.png" width="530" alt="arbitrum-trading Linux">
+
