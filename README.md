@@ -20,4 +20,4 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 </details>
 
-Prepare 
+Prepare a strategy input, choose 
