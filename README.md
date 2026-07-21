@@ -20,4 +20,7 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 </details>
 
-Prepare a strategy input, choose routing rules, and run the local executor or a backtest to inspect order 
+Prepare a strategy input, choose routing rules, and run the local executor or a backtest to inspect order decisions.
+
+```bash
+./arbitrum-trading 
