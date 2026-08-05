@@ -26,4 +26,4 @@ Prepare a strategy input, choose routing rules, and run the local executor or a 
 ./arbitrum-trading backtest --strategy strategy.json --data candles.csv
 ```
 
-Review every planned action against current conditions before connecting a live 
+Review every planned action against current conditions before connecting a live adapter. Per-step logs capture 
