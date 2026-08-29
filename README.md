@@ -30,4 +30,4 @@ Review every planned action against current conditions before connecting a live 
 
 ## Output
 
-The 
+The result summarizes executed 
