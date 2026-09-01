@@ -30,4 +30,4 @@ Review every planned action against current conditions before connecting a live 
 
 ## Output
 
-The result summarizes executed 
+The result summarizes executed strategy steps, routed 
