@@ -32,4 +32,6 @@ Review every planned action against current conditions before connecting a live 
 
 The result summarizes executed strategy steps, routed orders, fills recorded in backtests, and timing diagnostics.
 
-![arbitrum-trading output 
+![arbitrum-trading output summary](screenshots/arbitrum-trading-view1-e9770d.jpg)
+
+Keep input files 
