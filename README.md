@@ -34,4 +34,4 @@ The result summarizes executed strategy steps, routed orders, fills recorded in 
 
 ![arbitrum-trading output summary](screenshots/arbitrum-trading-view1-e9770d.jpg)
 
-Keep input files and output reports 
+Keep input files and output reports together so scenarios 
