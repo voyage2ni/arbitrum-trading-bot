@@ -34,4 +34,6 @@ The result summarizes executed strategy steps, routed orders, fills recorded in 
 
 ![arbitrum-trading output summary](screenshots/arbitrum-trading-view1-e9770d.jpg)
 
-Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs before the 
+Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs before the first run.
+
+## 
