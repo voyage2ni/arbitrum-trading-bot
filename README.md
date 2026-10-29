@@ -36,4 +36,6 @@ The result summarizes executed strategy steps, routed orders, fills recorded in 
 
 Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs before the first run.
 
-## 
+## Limitations
+
+The tool does 
