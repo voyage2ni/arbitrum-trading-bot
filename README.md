@@ -40,4 +40,4 @@ Keep input files and output reports together so scenarios are easy to reproduce.
 
 The tool does not connect to live venues or submit orders; all strategy execution and routing are local simulations for evaluation.
 
-Local validation checks strategy fields, order limits, and required input files. Export reports as JSON 
+Local validation checks strategy fields, order limits, and required input files. Export reports as JSON when another script needs 
