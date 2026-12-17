@@ -44,4 +44,4 @@ Local validation checks strategy fields, order limits, and required input files.
 
 ## License
 
-Released under the MIT 
+Released under the MIT license. See [LICENSE](LICENSE).
